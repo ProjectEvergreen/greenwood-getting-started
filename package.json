@@ -24,7 +24,7 @@
     "serve": "greenwood serve"
   },
   "devDependencies": {
-    "@greenwood/cli": "~0.35.0",
-    "@greenwood/plugin-markdown": "~0.35.0"
+    "@greenwood/cli": "~0.36.0-alpha.1",
+    "@greenwood/plugin-markdown": "~0.36.0-alpha.1"
   }
 }
